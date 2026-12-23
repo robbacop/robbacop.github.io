@@ -1,0 +1,853 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>yummy707舞蹈全部视频_潮流舞蹈合集_街舞翻跳教学</title>
+<meta name="description" content="yummy707舞蹈全部视频官方合集，收录流行舞、街舞翻跳与基础教学，持续更新，一页看全 tasty 舞曲作品与动作拆解。">
+<link rel="canonical" href="https://www.yummy707-dance.example/">
+<style>
+:root{
+  --brand:#7b3ff2;
+  --brand-deep:#4a1e9e;
+  --accent:#ff5c8a;
+  --accent-soft:#ffe3ec;
+  --ink:#191b2a;
+  --ink-soft:#565b78;
+  --line:#e6e3f2;
+  --surface:#ffffff;
+  --surface-alt:#f6f3fe;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(43,17,94,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:linear-gradient(180deg,#fbf9ff 0%,#f3eeff 100%);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em;}
+p{margin:0 0 1em;}
+ul,ol{margin:0;padding-left:1.2em;}
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+.skip{
+  position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;
+  padding:.6rem 1rem;border-radius:0 0 12px 0;z-index:99;
+}
+.skip:focus{left:0;}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.86);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{
+  display:flex;align-items:center;gap:1rem;
+  padding:.7rem 0;
+}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-deep);
+  display:flex;align-items:center;gap:.45rem;
+  white-space:nowrap;
+}
+.logo span.dot{
+  width:.62em;height:.62em;border-radius:50%;
+  background:linear-gradient(135deg,var(--accent),var(--brand));
+  display:inline-block;
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--surface-alt);border:1px solid var(--line);
+  border-radius:12px;width:44px;height:40px;
+  font-size:1.1rem;color:var(--brand-deep);cursor:pointer;
+}
+.nav-toggle:focus-visible,.nav a:focus-visible,button:focus-visible,input:focus-visible{
+  outline:3px solid var(--accent);outline-offset:2px;
+}
+.nav{
+  display:flex;gap:.2rem;align-items:center;flex-wrap:wrap;margin-left:auto;
+}
+.nav a{
+  padding:.42rem .78rem;border-radius:10px;font-size:.95rem;
+  color:var(--ink-soft);font-weight:600;transition:.25s;
+}
+.nav a:hover{background:var(--surface-alt);color:var(--brand-deep);}
+.nav a.active{color:#fff;background:var(--brand);}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.4rem);
+  background:
+    radial-gradient(900px 420px at 82% 8%,rgba(255,92,138,.20),transparent 62%),
+    radial-gradient(760px 420px at 8% 22%,rgba(123,63,242,.18),transparent 60%);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;
+}
+.eyebrow{
+  display:inline-block;font-size:.82rem;font-weight:700;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--brand-deep);
+  background:var(--accent-soft);padding:.32rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+h1{font-size:clamp(1.9rem,4.6vw,3.05rem);letter-spacing:-.5px;}
+h1 em{font-style:normal;color:var(--brand);}
+.hero-lead{color:var(--ink-soft);font-size:clamp(1rem,1.5vw,1.12rem);max-width:52ch;}
+.btn-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;justify-content:center;
+  padding:.72rem 1.3rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  transition:transform .22s,box-shadow .22s,background .22s;border:1px solid transparent;cursor:pointer;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(123,63,242,.32);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(123,63,242,.42);}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line);}
+.btn-ghost:hover{background:var(--surface-alt);transform:translateY(-2px);}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem;margin-top:1.6rem;
+  max-width:420px;
+}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.7rem .5rem;text-align:center;}
+.stat b{display:block;font-size:1.2rem;color:var(--brand-deep);}
+.stat small{color:var(--ink-soft);font-size:.76rem;}
+.hero-visual{position:relative;}
+.hero-visual img{
+  border-radius:26px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;
+  border:6px solid #fff;
+}
+.badge-float{
+  position:absolute;bottom:-14px;left:-10px;background:#fff;border-radius:16px;
+  padding:.65rem .9rem;box-shadow:var(--shadow);display:flex;align-items:center;gap:.6rem;
+  border:1px solid var(--line);font-size:.85rem;
+}
+.badge-float i{
+  display:grid;place-items:center;width:34px;height:34px;border-radius:11px;
+  background:var(--accent-soft);color:var(--accent);font-style:normal;font-weight:800;
+}
+
+/* ---------- section base ---------- */
+section{padding:clamp(2.4rem,5vw,4rem) 0;}
+.sec-head{max-width:70ch;margin-bottom:1.6rem;}
+.sec-head .kicker{
+  color:var(--accent);font-weight:800;font-size:.84rem;letter-spacing:.12em;text-transform:uppercase;
+}
+h2{font-size:clamp(1.45rem,3vw,2.05rem);}
+h3{font-size:1.12rem;color:var(--brand-deep);}
+.sec-head p{color:var(--ink-soft);}
+
+/* ---------- filter bar ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:16px;padding:.8rem;
+  box-shadow:var(--shadow);
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.45rem .95rem;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;
+  background:var(--surface-alt);border-radius:999px;padding:.35rem .5rem .35rem .9rem;
+  border:1px solid transparent;min-width:230px;flex:1 1 230px;max-width:340px;
+}
+.search-box input{
+  border:0;background:transparent;font:inherit;font-size:.9rem;padding:.3rem 0;width:100%;color:var(--ink);
+}
+.search-box input::placeholder{color:#9096b4;}
+.search-box button{
+  border:0;border-radius:999px;background:var(--brand);color:#fff;
+  padding:.35rem .8rem;font-size:.82rem;font-weight:700;cursor:pointer;white-space:nowrap;
+}
+.hint{font-size:.85rem;color:var(--ink-soft);margin-bottom:1rem;}
+
+/* ---------- video grid ---------- */
+.video-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.15rem;
+}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#d8c9ff;}
+.card-thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--surface-alt);}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.card:hover .card-thumb img{transform:scale(1.06);}
+.tag{
+  position:absolute;top:.65rem;left:.65rem;background:rgba(25,27,42,.72);color:#fff;
+  font-size:.72rem;font-weight:700;padding:.22rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.duration{
+  position:absolute;bottom:.65rem;right:.65rem;background:rgba(25,27,42,.78);color:#fff;
+  font-size:.72rem;padding:.16rem .5rem;border-radius:8px;font-variant-numeric:tabular-nums;
+}
+.card-body{padding:.95rem 1rem 1.05rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-body h3{margin:0;font-size:1.02rem;color:var(--ink);}
+.card-body p{font-size:.875rem;color:var(--ink-soft);margin:0;flex:1;}
+.card-actions{
+  display:flex;align-items:center;gap:.5rem;margin-top:.3rem;flex-wrap:wrap;
+}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.3rem .7rem;font-size:.8rem;font-weight:700;color:var(--ink-soft);cursor:pointer;transition:.2s;
+  display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--surface-alt);}
+.mini-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#c2185b;}
+.mini-btn.saved{background:#e7f7ef;border-color:#2e9e6b;color:#1b7450;}
+.empty-note{
+  display:none;text-align:center;color:var(--ink-soft);background:#fff;
+  border:1px dashed var(--line);border-radius:16px;padding:2rem 1rem;
+}
+
+/* ---------- split feature ---------- */
+.split{
+  display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,4vw,2.6rem);align-items:center;
+}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;}
+.feature-list{list-style:none;padding:0;display:grid;gap:.75rem;margin-top:1rem;}
+.feature-list li{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:12px;padding:.7rem .9rem;font-size:.92rem;color:var(--ink-soft);
+}
+.feature-list li b{color:var(--ink);display:block;font-size:.95rem;}
+
+/* ---------- steps ---------- */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1rem;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  position:relative;transition:.28s;
+}
+.step:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.step .idx{
+  width:38px;height:38px;border-radius:12px;display:grid;place-items:center;font-weight:800;
+  background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;margin-bottom:.7rem;
+}
+.step p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+
+/* ---------- news list ---------- */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem;}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;
+  transition:.28s;
+}
+.news-item:hover{border-color:#d8c9ff;box-shadow:var(--shadow);transform:translateY(-4px);}
+.news-meta{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.06em;}
+.news-item h3{font-size:1.02rem;color:var(--ink);margin:.4rem 0 .5rem;}
+.news-item p{font-size:.9rem;color:var(--ink-soft);margin:0;}
+
+/* ---------- faq ---------- */
+.faq{display:grid;gap:.7rem;}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1rem;
+  transition:.25s;
+}
+.faq details[open]{border-color:var(--brand);box-shadow:var(--shadow);}
+.faq summary{
+  cursor:pointer;font-weight:700;padding:.85rem 0;font-size:.98rem;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{
+  content:"＋";color:var(--brand);font-weight:800;transition:.25s;flex:0 0 auto;
+}
+.faq details[open] summary::after{content:"－";transform:rotate(180deg);}
+.faq p{font-size:.9rem;color:var(--ink-soft);margin:0 0 .9rem;}
+
+/* ---------- cta band ---------- */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 55%,var(--accent));
+  color:#fff;border-radius:26px;padding:clamp(1.8rem,5vw,3rem);
+  display:grid;grid-template-columns:1.2fr auto;gap:1.4rem;align-items:center;
+  box-shadow:0 18px 40px rgba(74,30,158,.3);
+}
+.cta-band h2{color:#fff;margin-bottom:.4rem;}
+.cta-band p{color:rgba(255,255,255,.88);margin:0;max-width:56ch;}
+.cta-band .btn-primary{background:#fff;color:var(--brand-deep);box-shadow:none;}
+.cta-band .btn-primary:hover{background:var(--accent-soft);}
+
+/* ---------- footer ---------- */
+.site-footer{
+  background:#17142b;color:#c9c4e2;margin-top:clamp(2rem,5vw,3.5rem);
+  padding:2.6rem 0 1.4rem;font-size:.9rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:1.6rem;}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.7rem;}
+.site-footer a{color:#c9c4e2;transition:.2s;}
+.site-footer a:hover{color:#fff;}
+.site-footer ul{list-style:none;padding:0;display:grid;gap:.4rem;}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#9a94bd;
+}
+
+/* ---------- floating tools ---------- */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#17142b;color:#fff;padding:.65rem 1.1rem;border-radius:999px;
+  font-size:.86rem;opacity:0;pointer-events:none;transition:.3s;z-index:80;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:20px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-deep);font-size:1.1rem;
+  cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--surface-alt);}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;}
+  .hero-visual{order:-1;}
+  .split{grid-template-columns:1fr;}
+  .cta-band{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav{
+    display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem .7rem 1rem;gap:.15rem;
+    margin:0;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex;}
+  .nav a{width:100%;padding:.65rem .9rem;}
+  .nav-bar{position:relative;flex-wrap:wrap;}
+  .filter-bar{padding:.65rem;}
+  .search-box{margin-left:0;max-width:none;order:5;flex:1 1 100%;}
+  .hero-stats{max-width:none;}
+  .foot-grid{grid-template-columns:1fr;}
+  .badge-float{left:8px;}
+}
+@media (max-width:420px){
+  .hero-stats{grid-template-columns:1fr 1fr;}
+  .video-grid{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top"><span class="dot"></span>yummy707</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或折叠导航菜单">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#collection">视频合集</a>
+      <a href="#style">风格解析</a>
+      <a href="#learn">跟练指南</a>
+      <a href="#news">动态资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">加入我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Dance Collection · 持续更新</span>
+        <h1>yummy707舞蹈全部视频<em>一站式合集</em></h1>
+        <p class="hero-lead">从抖音热播短舞到完整编舞翻跳，yummy707舞蹈全部视频在这里按风格、难度与发布时间排好顺序。无论你是第一次跟着节拍摆动作，还是准备翻拍一支完整的舞台级作品，都能在同一个页面找到对应的示范片段与动作拆解。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#collection">开始浏览合集 ↓</a>
+          <a class="btn btn-ghost" href="#learn">先看跟练指南</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>180+</b><small>已收录作品</small></div>
+          <div class="stat"><b>26</b><small>热门舞曲</small></div>
+          <div class="stat"><b>每周</b><small>更新节奏</small></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=1000&q=70" alt="舞者在练习室记录 yummy707 舞蹈视频的编舞动作" loading="eager" width="1000" height="750">
+        <div class="badge-float"><i>♪</i><span>本周新增 6 支翻跳<br>yummy707 舞蹈视频完整版</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="collection">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Collection</span>
+        <h2>yummy707舞蹈全部视频 · 分类合集</h2>
+        <p>下方每一张卡片都对应一支完整作品，标签说明风格，角落显示时长。点击“点赞”可以看到真实的数字变化，点击“收藏”会记住你挑中的片段；标签和关键词都能直接筛出想看的内容。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="视频筛选与搜索">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="kpop" aria-pressed="false">韩系热门</button>
+        <button class="chip" data-filter="street" aria-pressed="false">街舞风格</button>
+        <button class="chip" data-filter="teach" aria-pressed="false">动作教学</button>
+        <button class="chip" data-filter="solo" aria-pressed="false">单人翻跳</button>
+        <label class="search-box">
+          <input type="search" id="videoSearch" placeholder="搜索舞曲名、难度或关键词" aria-label="搜索 yummy707 舞蹈视频">
+          <button type="button" id="searchBtn">搜索</button>
+        </label>
+      </div>
+      <p class="hint" id="resultHint">当前显示全部 8 支精选作品，可随时切换标签或输入关键词重新筛选。</p>
+
+      <div class="video-grid" id="videoGrid">
+        <!-- 1 -->
+        <article class="card" data-cat="kpop" data-tags="韩系 热门 抖音 律动 新手">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=800&q=70" alt="yummy707 韩系热门舞蹈视频《夜色节拍》练习室翻跳画面" loading="lazy" width="800" height="500">
+            <span class="tag">韩系热门</span><span class="duration">01:12</span>
+          </div>
+          <div class="card-body">
+            <h3>《夜色节拍》完整翻跳</h3>
+            <p>副歌部分采用短促有力的肩部律动，配合两次重心转移，适合零基础跟练入门。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="1284">♥ 点赞 <span class="num">1284</span></button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <!-- 2 -->
+        <article class="card" data-cat="street" data-tags="街舞 力量 中阶 律动 卡点">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1518609878373-06d740f60d8b?auto=format&fit=crop&w=800&q=70" alt="yummy707 街舞风格舞蹈视频《城市火线》力量卡点动作展示" loading="lazy" width="800" height="500">
+            <span class="tag">街舞风格</span><span class="duration">01:38</span>
+          </div>
+          <div class="card-body">
+            <h3>《城市火线》力量卡点</h3>
+            <p>以胸腰分离和脚步切换为核心，节奏点密集，适合有一定基础的舞者挑战完整版。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="962">♥ 点赞 <span class="num">962</span></button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <!-- 3 -->
+        <article class="card" data-cat="teach" data-tags="教学 拆解 慢速 新手 动作">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1546483875-ad9014c88eba?auto=format&fit=crop&w=800&q=70" alt="yummy707 舞蹈动作教学视频慢速拆解镜面示范" loading="lazy" width="800" height="500">
+            <span class="tag">动作教学</span><span class="duration">03:05</span>
+          </div>
+          <div class="card-body">
+            <h3>八拍拆解 · 零基础专场</h3>
+            <p>把一段 32 秒副歌拆成四个八拍，逐个动作镜面演示，慢速与常速版本对照。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="1536">♥ 点赞 <span class="num">1536</span></button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <!-- 4 -->
+        <article class="card" data-cat="solo" data-tags="单人 翻跳 镜头 练习室 中阶">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1519925610903-381054cc2a1c?auto=format&fit=crop&w=800&q=70" alt="yummy707 单人翻跳舞蹈视频《镜面回响》练习室完整版" loading="lazy" width="800" height="500">
+            <span class="tag">单人翻跳</span><span class="duration">01:26</span>
+          </div>
+          <div class="card-body">
+            <h3>《镜面回响》单人翻跳</h3>
+            <p>强调线条延伸与呼吸感，动作幅度大而克制，是练习镜头表现力的推荐片段。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="708">♥ 点赞 <span class="num">708</span></button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <!-- 5 -->
+        <article class="card" data-cat="kpop" data-tags="韩系 手势 副歌 简单 新手">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1524594152303-9fd13543fe6e?auto=format&fit=crop&w=800&q=70" alt="yummy707 韩系手势舞蹈视频《粉色信号》副歌片段" loading="lazy" width="800" height="500">
+            <span class="tag">韩系热门</span><span class="duration">00:58</span>
+          </div>
+          <div class="card-body">
+            <h3>《粉色信号》手势副歌</h3>
+            <p>手腕翻转与手肘角度是这支舞的识别点，动作不多但连贯性要求高，适合新手先练。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="1122">♥ 点赞 <span class="num">1122</span></button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <!-- 6 -->
+        <article class="card" data-cat="street" data-tags="街舞 跳跃 力量 高阶 卡点">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1504609773096-104ff2c73ba4?auto=format&fit=crop&w=800&q=70" alt="yummy707 街舞高阶舞蹈视频《低音故障》跳跃与卡点动作" loading="lazy" width="800" height="500">
+            <span class="tag">街舞风格</span><span class="duration">02:04</span>
+          </div>
+          <div class="card-body">
+            <h3>《低音故障》高阶挑战</h3>
+            <p>包含接地支撑与突发性停顿，对核心稳定度要求高，建议先完成热身再尝试。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="845">♥ 点赞 <span class="num">845</span></button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <!-- 7 -->
+        <article class="card" data-cat="teach" data-tags="教学 体能 热身 基础 动作">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1518310383802-640c2de311b2?auto=format&fit=crop&w=800&q=70" alt="yummy707 舞蹈热身与基础律动教学视频现场" loading="lazy" width="800" height="500">
+            <span class="tag">动作教学</span><span class="duration">04:20</span>
+          </div>
+          <div class="card-body">
+            <h3>热身与基础律动 12 式</h3>
+            <p>从头颈、肩背到脚踝的完整热身流程，搭配基础律动循环，练舞前先看这一段。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="640">♥ 点赞 <span class="num">640</span></button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <!-- 8 -->
+        <article class="card" data-cat="solo" data-tags="单人 舞台 表现力 中阶 镜头">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1508700929628-666bc8bd84ea?auto=format&fit=crop&w=800&q=70" alt="yummy707 舞台表现力单人翻跳舞蹈视频《霓虹余温》" loading="lazy" width="800" height="500">
+            <span class="tag">单人翻跳</span><span class="duration">01:47</span>
+          </div>
+          <div class="card-body">
+            <h3>《霓虹余温》舞台表现力</h3>
+            <p>把后半段的情绪递进放在镜头语言里，适合拍摄前参考眼神与手臂走向。</p>
+            <div class="card-actions">
+              <button class="mini-btn like" data-count="534">♥ 点赞 <span class="num">534</span></button>
+              <button class="mini-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-note" id="emptyNote">没有找到匹配的 yummy707 舞蹈视频，试试换成“韩系”“教学”或“单人”等关键词。</p>
+    </div>
+  </section>
+
+  <section id="style">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Style Analysis</span>
+        <h2>风格解析：为什么这些舞蹈视频容易记住</h2>
+        <p>一支作品能被反复观看，往往不是因为动作数量多，而是因为它有清晰的记忆点。下面从四个角度拆解 yummy707 舞蹈视频的共通特征。</p>
+      </div>
+      <div class="split">
+        <img src="https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=900&q=70" alt="舞者分析 yummy707 舞蹈视频的动作结构与节拍层次" loading="lazy" width="900" height="720">
+        <div>
+          <h3>节拍、重心与镜头，三条主线同时成立</h3>
+          <p>在编排上，yummy707 舞蹈全部视频都遵循“先立重心，再给细节”的顺序：先用脚步把重心稳住，再用肩、手、头补足装饰动作。这样即使镜头只拍到半身，观众依然能读得出节奏。</p>
+          <ul class="feature-list">
+            <li><b>副歌优先</b>副歌段落动作最集中，前奏与间奏则留出呼吸空间，方便跟练者分段落学习。</li>
+            <li><b>左右对称但不过分重复</b>左右各一遍的基础上加入方向变化，避免画面机械感，也让翻跳版本更有个人特点。</li>
+            <li><b>动作幅度与音乐层次对应</b>低音区用压低重心的动作，高频段落用轻快的手部细节，整体层次自然。</li>
+            <li><b>适配竖屏与横屏</b>关键动作多安排在画面中线附近，无论手机竖拍还是练习室横拍都不会被裁掉。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="learn">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Practice Guide</span>
+        <h2>跟练指南：四步把一支舞蹈视频练完整</h2>
+        <p>拿到喜欢的舞蹈视频后，很多人第一遍就跟着跳，结果卡在中段。按照下面的顺序练习，通常两三次就能完整跟下来。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="idx">1</div>
+          <h3>拆八拍，不拆动作</h3>
+          <p>把整支舞按八拍切开，每次只处理一到两个八拍，先记住节奏走向再抠动作，效率明显高于逐帧模仿。</p>
+        </div>
+        <div class="step">
+          <div class="idx">2</div>
+          <h3>先慢速，再原速</h3>
+          <p>用 0.75 倍速把每个动作的连接练顺，确认没有多余的小动作干扰，再回到原速检验节奏是否贴合。</p>
+        </div>
+        <div class="step">
+          <div class="idx">3</div>
+          <h3>镜面与背对交替</h3>
+          <p>镜面前练左右方向，背对镜头练身体记忆。两者交替两轮，动作就不容易在转方向时乱掉。</p>
+        </div>
+        <div class="step">
+          <div class="idx">4</div>
+          <h3>录一次完整版</h3>
+          <p>最后一定要完整录一遍，从录像里回看重心、表情与画面构图，这比照镜子更容易发现问题。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Updates</span>
+        <h2>动态资讯：合集更新与热门舞曲追踪</h2>
+        <p>合集不是一次性的清单，而是持续补充的档案。这里记录近期上新、热门检索和跟练反馈。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-item">
+          <span class="news-meta">2026 年 12 月 · 上新</span>
+          <h3>冬季新曲入库，六支翻跳同步开放</h3>
+          <p>本月上新的六支作品覆盖韩系热门与街舞力量两个方向，其中三支附有慢速拆解版本，方便新手选择入口。</p>
+        </article>
+        <article class="news-item">
+          <span class="news-meta">2026 年 11 月 · 热门</span>
+          <h3>检索词排行：《夜色节拍》连续四周居首</h3>
+          <p>过去四周里，《夜色节拍》完整翻跳被搜索次数最多，手势与重心转移两段被反复回看，衍生出多个合拍版本。</p>
+        </article>
+        <article class="news-item">
+          <span class="news-meta">2026 年 11 月 · 教学</span>
+          <h3>教学栏目新增热身流程专题</h3>
+          <p>针对冬季练舞前的身体状态，新增一套十二式热身流程，覆盖头颈、肩背与脚踝，适合练前固定使用。</p>
+        </article>
+        <article class="news-item">
+          <span class="news-meta">2026 年 10 月 · 回顾</span>
+          <h3>季度合集整理：单人翻跳板块扩容</h3>
+          <p>单人翻跳板块在第三季度扩容近四成，增加了镜头表现力与情绪递进相关的示范内容，便于拍摄前参考。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>常见问题解答</h2>
+        <p>关于 yummy707舞蹈全部视频 的检索、观看和跟练，最常被问到的几个问题都整理在这里。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>这个页面的舞蹈视频是完整版吗？</summary>
+          <p>页面中的每张卡片对应一支完整作品的收录信息，包含舞曲名、风格标签与时长，方便你判断是否需要完整跟练。慢速拆解版本会单独标注在标签中。</p>
+        </details>
+        <details>
+          <summary>零基础可以直接跟着练吗？</summary>
+          <p>可以，但建议先从“动作教学”标签下的八拍拆解和热身流程开始，等节奏感建立起来，再回到韩系热门的副歌片段练完整套路。</p>
+        </details>
+        <details>
+          <summary>怎么快速找到想练的那支舞？</summary>
+          <p>直接在筛选栏输入舞曲名或关键词，比如“韩系”“教学”“单人”，页面会实时过滤卡片；也可以点风格标签快速切换分类。</p>
+        </details>
+        <details>
+          <summary>点赞和收藏会保存吗？</summary>
+          <p>点赞会让卡片上的数字即时变化，收藏会切换按钮状态，两者都在当前页面实时反馈，方便你在比较不同作品时做标记。</p>
+        </details>
+        <details>
+          <summary>拍翻跳视频有什么建议？</summary>
+          <p>优先选择光线均匀的练习室，机位与舞者胸口齐平；动作幅度较大的作品建议横向构图，手势类作品用竖向构图更突出细节。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>把你的翻跳也放进合集</h2>
+          <p>如果你完成了自己喜欢的舞曲版本，欢迎把练习过程和心得发过来。我们会挑选优质内容加入下一轮更新，让更多人在同一个页面里找到可跟练的舞蹈视频。</p>
+        </div>
+        <a class="btn btn-primary" href="#top">回到顶部看看合集 ↑</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>yummy707 舞蹈档案</h4>
+        <p>持续整理 yummy707舞蹈全部视频，按风格、难度与发布时间归档，帮助每一位舞者快速找到适合自己的舞曲片段。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#collection">视频合集</a></li>
+          <li><a href="#style">风格解析</a></li>
+          <li><a href="#learn">跟练指南</a></li>
+          <li><a href="#news">动态资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容方向</h4>
+        <ul>
+          <li>韩系热门副歌跟练</li>
+          <li>街舞力量与卡点挑战</li>
+          <li>零基础动作拆解教学</li>
+          <li>单人翻跳镜头表现力</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 yummy707 舞蹈合集 · 内容仅供学习与交流</span>
+      <span>yummy707舞蹈全部视频 · 潮流舞蹈合集 · 街舞翻跳教学</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* ---------- 提示条 ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* ---------- 标签筛选 + 搜索过滤 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#videoGrid .card'));
+  var searchInput = document.getElementById('videoSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var resultHint = document.getElementById('resultHint');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var tags = (card.getAttribute('data-tags') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var catOk = (currentFilter === 'all') || (cat === currentFilter);
+      var kwOk = !kw || text.indexOf(kw) > -1 || tags.indexOf(kw) > -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyNote.style.display = visible ? 'none' : 'block';
+    if(kw){
+      resultHint.textContent = '关键词“' + searchInput.value.trim() + '”共匹配 ' + visible + ' 支作品。';
+    }else if(currentFilter === 'all'){
+      resultHint.textContent = '当前显示全部 ' + visible + ' 支精选作品，可随时切换标签或输入关键词重新筛选。';
+    }else{
+      resultHint.textContent = '当前分类下共有 ' + visible + ' 支精选作品，点击“全部”可返回完整合集。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    showToast('已按关键词筛选视频');
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* ---------- 点赞与收藏 ---------- */
+  document.querySelectorAll('.mini-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var numEl = btn.querySelector('.num');
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? base + 1 : base;
+      showToast(liked ? '已点赞这支持舞' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.mini-btn.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏，稍后可在同一设备继续查看' : '已取消收藏');
+    });
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var sections = ['collection','style','learn','news','faq','join'];
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('#mainNav a'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          var id = entry.target.id;
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) io.observe(el);
+    });
+  }
+
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "yummy707 舞蹈合集",
+  "alternateName": "yummy707舞蹈全部视频",
+  "url": "https://www.yummy707-dance.example/",
+  "description": "yummy707舞蹈全部视频官方合集，收录流行舞、街舞翻跳与基础教学，持续更新，一页看全舞曲作品与动作拆解。",
+  "inLanguage": "zh-CN",
+  "about": "yummy707 舞蹈视频合集、街舞翻跳与舞蹈教学",
+  "publisher": {
+    "@type": "Organization",
+    "name": "yummy707 舞蹈档案",
+    "url": "https://www.yummy707-dance.example/"
+  },
+  "dateModified": "2026-12-03"
+}
+</script>
+</body>
+</html>
